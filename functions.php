@@ -3,13 +3,15 @@
  * DS Nice Chronicles functions and definitions.
  *
  * @package DS_Nice_Chronicles
+ * @author  dsweb73
+ * @link    https://github.com/ds-web73/ds-nice-chronicles
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DS_NICE_CHRONICLES_VERSION', '1.0.0' );
+define( 'DS_NICE_CHRONICLES_VERSION', '1.0.2' );
 
 require get_template_directory() . '/inc/class-ds-nice-chronicles-menu-walker.php';
 require get_template_directory() . '/inc/customizer.php';

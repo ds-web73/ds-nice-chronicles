@@ -1,11 +1,12 @@
 /*
 Theme Name: DS Nice Chronicles
-Author: ds-web73
-Author URI: https://ds-web.fr
+Theme URI: https://github.com/ds-web73/ds-nice-chronicles
+Author: dsweb73
+Author URI: https://github.com/ds-web73
 Description: A calm, magazine-style classic theme with a sticky sidebar. The sidebar holds search, a multi-level menu, widgets, recent posts and contact details, and slides in on tablets and phones. The homepage combines a banner, up to four feature blocks with icons picked from a visual list, and a grid of latest posts. Everything is set in the Customizer: accent colour, sidebar side, banner, features, social links, contact details and footer. Fonts and icons are bundled, so the theme makes no external request.
-Version: 1.0.0
+Version: 1.0.2
 Requires at least: 6.3
-Tested up to: 7.2
+Tested up to: 6.7
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +14,7 @@ Text Domain: ds-nice-chronicles
 Domain Path: /languages
 Tags: blog, news, two-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, custom-menu, featured-images, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
 
-DS Nice Chronicles WordPress Theme, (C) 2026 DS-Web.
+DS Nice Chronicles WordPress Theme, (C) 2026 dsweb73.
 DS Nice Chronicles is distributed under the terms of the GNU GPL v2 or later.
 */
 

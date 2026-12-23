@@ -1,9 +1,9 @@
 === DS Nice Chronicles ===
-Contributors: ds-web73
+Contributors: dsweb73
 Requires at least: 6.3
-Tested up to: 7.2
+Tested up to: 6.7
 Requires PHP: 7.4
-Version: 1.0.0
+Version: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,12 @@ DS Nice Chronicles is a classic theme for blogs, small businesses and personal s
 No. The theme does not track visitors, sets no cookie and makes no external request: fonts and
 icons are served from the theme folder.
 
+= Does the theme hide the WordPress or PHP version? =
+
+No. Hiding version numbers is plugin territory, so the theme leaves WordPress's default
+behaviour alone. Use a dedicated plugin, and set expose_php = Off in php.ini (or ask your
+host) to remove the X-Powered-By header.
+
 = Can I remove the footer credit? =
 
 Yes. Untick "Show the theme credit" in Appearance > Customize > DS Nice Chronicles options >
@@ -64,12 +70,18 @@ to get clean crops.
 
 == Changelog ==
 
+= 1.0.2 =
+* Author name corrected to dsweb73.
+
+= 1.0.1 =
+* Theme URI, author and contributor details.
+
 = 1.0.0 =
 * First release.
 
 == Copyright ==
 
-DS Nice Chronicles WordPress Theme, Copyright 2026 DS-Web.
+DS Nice Chronicles WordPress Theme, Copyright 2026 dsweb73.
 DS Nice Chronicles is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
@@ -99,7 +111,7 @@ License: SIL Open Font License 1.1, https://scripts.sil.org/OFL
 Source: https://github.com/adobe-fonts/source-serif
 
 Icon list data (assets/data/icons.json) is generated from Font Awesome Free metadata
-(CC BY 4.0). French search keywords and category names, Copyright 2026 DS-Web, GPLv2 or later.
+(CC BY 4.0). French search keywords and category names, Copyright 2026 dsweb73, GPLv2 or later.
 
-Banner illustration (assets/images/hero.svg) and screenshot.png, Copyright 2026 DS-Web,
+Banner illustration (assets/images/hero.svg) and screenshot.png, Copyright 2026 dsweb73,
 GPLv2 or later.

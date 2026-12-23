@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: DS Nice Chronicles 1.0.0\n"
-"Report-Msgid-Bugs-To: contact@ds-web.fr\n"
+"Report-Msgid-Bugs-To: https://github.com/ds-web73/ds-nice-chronicles/issues\n"
 "POT-Creation-Date: 2026-12-23T09:59:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -16,8 +16,13 @@ msgstr ""
 "X-Generator: WP-CLI 2.11.0\n"
 
 #. Theme Name of the theme
-#: style.css functions.php:119
+#: style.css functions.php:121
 msgid "DS Nice Chronicles"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/ds-web73/ds-nice-chronicles"
 msgstr ""
 
 #. Description of the theme
@@ -43,12 +48,12 @@ msgstr ""
 
 #. Author of the theme
 #: style.css
-msgid "DS-Web"
+msgid "dsweb73"
 msgstr ""
 
 #. Author URI of the theme
 #: style.css
-msgid "https://ds-web.fr"
+msgid "https://github.com/ds-web73"
 msgstr ""
 
 #: 404.php:12
@@ -92,67 +97,67 @@ msgstr "Introduction"
 msgid "All posts"
 msgstr "Tous les articles"
 
-#: functions.php:52
+#: functions.php:54
 msgid "Accent"
 msgstr "Accent"
 
-#: functions.php:57
+#: functions.php:59
 msgid "Ink"
 msgstr "Encre"
 
-#: functions.php:62
+#: functions.php:64
 msgid "Muted"
 msgstr "Atténué"
 
-#: functions.php:67
+#: functions.php:69
 msgid "Paper"
 msgstr "Papier"
 
-#: functions.php:72
+#: functions.php:74
 msgid "White"
 msgstr "Blanc"
 
-#: functions.php:88
+#: functions.php:90
 msgid "Sidebar menu"
 msgstr "Menu de la barre latérale"
 
-#: functions.php:106
+#: functions.php:108
 msgid "Card"
 msgstr "Carte"
 
-#: functions.php:113
+#: functions.php:115
 msgid "Kicker"
 msgstr "Surtitre"
 
-#: functions.php:124
+#: functions.php:126
 msgid "Call to action"
 msgstr "Appel à l'action"
 
-#: functions.php:125
+#: functions.php:127
 msgid "A card with a short title, a sentence and a button."
 msgstr "Une carte avec un titre court, une phrase et un bouton."
 
-#: functions.php:128
+#: functions.php:130
 msgid "Newsletter"
 msgstr "Lettre d'information"
 
-#: functions.php:129
+#: functions.php:131
 msgid "One calm letter a month"
 msgstr "Une lettre calme par mois"
 
-#: functions.php:130
+#: functions.php:132
 msgid "New stories, a few links worth reading and nothing else."
 msgstr "Les nouveaux récits, quelques liens à lire, et rien d'autre."
 
-#: functions.php:131
+#: functions.php:133
 msgid "Subscribe"
 msgstr "S'abonner"
 
-#: functions.php:152 sidebar.php:9
+#: functions.php:154 sidebar.php:9
 msgid "Sidebar"
 msgstr "Barre latérale"
 
-#: functions.php:154
+#: functions.php:156
 msgid ""
 "Widgets shown in the sidebar, below the menu. If empty, recent posts and "
 "contact details are displayed."
