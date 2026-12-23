@@ -1,0 +1,645 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: DS Nice Chronicles 1.0.0\n"
+"Report-Msgid-Bugs-To: contact@ds-web.fr\n"
+"POT-Creation-Date: 2026-12-23T09:59:06+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: ds-nice-chronicles\n"
+"X-Generator: WP-CLI 2.11.0\n"
+
+#. Theme Name of the theme
+#: style.css functions.php:119
+msgid "DS Nice Chronicles"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"A calm, magazine-style classic theme with a sticky sidebar. The sidebar "
+"holds search, a multi-level menu, widgets, recent posts and contact details,"
+" and slides in on tablets and phones. The homepage combines a banner, up to "
+"four feature blocks with icons picked from a visual list, and a grid of "
+"latest posts. Everything is set in the Customizer: accent colour, sidebar "
+"side, banner, features, social links, contact details and footer. Fonts and "
+"icons are bundled, so the theme makes no external request."
+msgstr ""
+"Un thème classique au style magazine, calme et lisible, avec une barre "
+"latérale fixe. Elle regroupe la recherche, un menu à plusieurs niveaux, des "
+"widgets, les articles récents et les coordonnées, et s'ouvre en panneau sur "
+"tablette et smartphone. L'accueil réunit une bannière, jusqu'à quatre blocs "
+"d'atouts avec des icônes choisies dans une liste visuelle, et une grille des"
+" derniers articles. Tout se règle dans l'outil de personnalisation : couleur"
+" d'accent, côté de la barre latérale, bannière, atouts, réseaux sociaux, "
+"coordonnées et pied de page. Polices et icônes sont incluses : le thème ne "
+"fait aucun appel externe."
+
+#. Author of the theme
+#: style.css
+msgid "DS-Web"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://ds-web.fr"
+msgstr ""
+
+#: 404.php:12
+msgid "Error 404"
+msgstr "Erreur 404"
+
+#: 404.php:13
+msgid "Page not found"
+msgstr "Page introuvable"
+
+#: 404.php:14
+msgid ""
+"The page you are looking for does not exist or has been moved. Try a search:"
+msgstr ""
+"La page demandée n'existe pas ou a été déplacée. Essayez une recherche :"
+
+#: 404.php:16 template-parts/content-none.php:18
+msgid "Search again"
+msgstr "Nouvelle recherche"
+
+#: 404.php:17
+msgid "Back to home"
+msgstr "Retour à l'accueil"
+
+#. translators: %s: number of comments.
+#: comments.php:19
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s commentaire"
+msgstr[1] "%s commentaires"
+
+#: comments.php:40
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: front-page.php:27
+msgid "Introduction"
+msgstr "Introduction"
+
+#: front-page.php:152
+msgid "All posts"
+msgstr "Tous les articles"
+
+#: functions.php:52
+msgid "Accent"
+msgstr "Accent"
+
+#: functions.php:57
+msgid "Ink"
+msgstr "Encre"
+
+#: functions.php:62
+msgid "Muted"
+msgstr "Atténué"
+
+#: functions.php:67
+msgid "Paper"
+msgstr "Papier"
+
+#: functions.php:72
+msgid "White"
+msgstr "Blanc"
+
+#: functions.php:88
+msgid "Sidebar menu"
+msgstr "Menu de la barre latérale"
+
+#: functions.php:106
+msgid "Card"
+msgstr "Carte"
+
+#: functions.php:113
+msgid "Kicker"
+msgstr "Surtitre"
+
+#: functions.php:124
+msgid "Call to action"
+msgstr "Appel à l'action"
+
+#: functions.php:125
+msgid "A card with a short title, a sentence and a button."
+msgstr "Une carte avec un titre court, une phrase et un bouton."
+
+#: functions.php:128
+msgid "Newsletter"
+msgstr "Lettre d'information"
+
+#: functions.php:129
+msgid "One calm letter a month"
+msgstr "Une lettre calme par mois"
+
+#: functions.php:130
+msgid "New stories, a few links worth reading and nothing else."
+msgstr "Les nouveaux récits, quelques liens à lire, et rien d'autre."
+
+#: functions.php:131
+msgid "Subscribe"
+msgstr "S'abonner"
+
+#: functions.php:152 sidebar.php:9
+msgid "Sidebar"
+msgstr "Barre latérale"
+
+#: functions.php:154
+msgid ""
+"Widgets shown in the sidebar, below the menu. If empty, recent posts and "
+"contact details are displayed."
+msgstr ""
+"Widgets affichés dans la barre latérale, sous le menu. Si vide, les articles"
+" récents et les coordonnées sont affichés."
+
+#: header.php:17
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#: header.php:26 sidebar.php:22
+msgid "Menu"
+msgstr "Menu"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:36 inc/customizer.php:328
+msgid "Choose an icon"
+msgstr "Choisir une icône"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:37
+msgid "Remove"
+msgstr "Retirer"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:42
+msgid "Search an icon"
+msgstr "Rechercher une icône"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:43
+msgid "Search (e.g. phone, maison, vinyle)…"
+msgstr "Rechercher (ex. maison, téléphone, phone)…"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:44
+msgid "Category"
+msgstr "Catégorie"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:46
+msgid "All categories"
+msgstr "Toutes les catégories"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:49
+msgid "Icons"
+msgstr "Icônes"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:51
+msgid "Show more"
+msgstr "Afficher plus"
+
+#: inc/class-ds-nice-chronicles-icon-control.php:55
+msgid "Enter the class manually"
+msgstr "Saisir la classe à la main"
+
+#. translators: %s: menu item title.
+#: inc/class-ds-nice-chronicles-menu-walker.php:95
+msgid "Submenu: %s"
+msgstr "Sous-menu : %s"
+
+#: inc/customizer.php:24
+msgid "Hi, welcome to our site"
+msgstr ""
+"Bonjour,\n"
+"bienvenue sur notre site"
+
+#: inc/customizer.php:26
+msgid ""
+"Introduce yourself here in a few sentences. This text can be changed in "
+"Appearance > Customize > DS Nice Chronicles options > Home banner."
+msgstr ""
+"Présentez-vous ici en quelques phrases. Ce texte se modifie dans Apparence >"
+" Personnaliser > Options DS Nice Chronicles > Bannière d'accueil."
+
+#: inc/customizer.php:27
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#: inc/customizer.php:34
+msgid "What we offer"
+msgstr "Nos atouts"
+
+#: inc/customizer.php:37 index.php:19
+msgid "Latest posts"
+msgstr "Derniers articles"
+
+#: inc/customizer.php:42
+msgid "Recent posts"
+msgstr "Articles récents"
+
+#: inc/customizer.php:43
+msgid "Get in touch"
+msgstr "Nous contacter"
+
+#: inc/customizer.php:51
+msgid "Quality"
+msgstr "Qualité"
+
+#: inc/customizer.php:52 inc/customizer.php:55 inc/customizer.php:58
+#: inc/customizer.php:61
+msgid "Describe one of your strengths in two or three sentences."
+msgstr "Décrivez l'un de vos atouts en deux ou trois phrases."
+
+#: inc/customizer.php:54
+msgid "Responsiveness"
+msgstr "Réactivité"
+
+#: inc/customizer.php:57
+msgid "Performance"
+msgstr "Performance"
+
+#: inc/customizer.php:60
+msgid "Follow-up"
+msgstr "Suivi"
+
+#: inc/customizer.php:178
+msgid "DS Nice Chronicles options"
+msgstr "Options DS Nice Chronicles"
+
+#: inc/customizer.php:184
+msgid "Colour & layout"
+msgstr "Couleur et mise en page"
+
+#: inc/customizer.php:187
+msgid "Accent colour"
+msgstr "Couleur d'accent"
+
+#: inc/customizer.php:193
+msgid "Sidebar position"
+msgstr "Position de la barre latérale"
+
+#: inc/customizer.php:197
+msgid "Left"
+msgstr "À gauche"
+
+#: inc/customizer.php:198
+msgid "Right"
+msgstr "À droite"
+
+#: inc/customizer.php:204 inc/template-tags.php:71
+msgid "Social links"
+msgstr "Réseaux sociaux"
+
+#: inc/customizer.php:204
+msgid "Leave empty to hide an icon."
+msgstr "Laisser vide pour masquer une icône."
+
+#: inc/customizer.php:210
+msgid "Home banner"
+msgstr "Bannière d'accueil"
+
+#: inc/customizer.php:211
+msgid "Show the banner"
+msgstr "Afficher la bannière"
+
+#: inc/customizer.php:212
+msgid "Title"
+msgstr "Titre"
+
+#: inc/customizer.php:212
+msgid "Line breaks are kept."
+msgstr "Les retours à la ligne sont conservés."
+
+#: inc/customizer.php:213
+msgid "Subtitle"
+msgstr "Sous-titre"
+
+#: inc/customizer.php:214
+msgid "Text"
+msgstr "Texte"
+
+#: inc/customizer.php:215
+msgid "Button label"
+msgstr "Texte du bouton"
+
+#: inc/customizer.php:216
+msgid "Button link"
+msgstr "Lien du bouton"
+
+#: inc/customizer.php:219
+msgid "Image"
+msgstr "Image"
+
+#: inc/customizer.php:225
+msgid "Image framing"
+msgstr "Cadrage de l'image"
+
+#: inc/customizer.php:226
+msgid "\"Whole image\" never crops: best for a logo or an illustration."
+msgstr ""
+"« Image entière » ne rogne jamais : idéal pour un logo ou une illustration."
+
+#: inc/customizer.php:230
+msgid "Fill the frame (the image may be cropped)"
+msgstr "Remplir le cadre (l'image peut être rognée)"
+
+#: inc/customizer.php:231
+msgid "Whole image (never cropped)"
+msgstr "Image entière (jamais rognée)"
+
+#: inc/customizer.php:240
+msgid "Part of the image to keep when cropped"
+msgstr "Partie de l'image à garder en cas de rognage"
+
+#: inc/customizer.php:244
+msgid "Top"
+msgstr "Haut"
+
+#: inc/customizer.php:245
+msgid "Centre"
+msgstr "Centre"
+
+#: inc/customizer.php:246
+msgid "Bottom"
+msgstr "Bas"
+
+#: inc/customizer.php:258
+msgid "Home features"
+msgstr "Atouts (accueil)"
+
+#: inc/customizer.php:260
+msgid "Up to 4 blocks. A block is shown when it has a title."
+msgstr "Jusqu'à 4 blocs. Un bloc s'affiche dès qu'il a un titre."
+
+#: inc/customizer.php:263
+msgid "Show the features"
+msgstr "Afficher les atouts"
+
+#: inc/customizer.php:264 inc/customizer.php:296
+msgid "Section title"
+msgstr "Titre de la section"
+
+#. translators: %d: block number.
+#: inc/customizer.php:279
+msgid "Block %d — icon"
+msgstr "Bloc %d — icône"
+
+#. translators: %d: block number.
+#: inc/customizer.php:285
+msgid "Block %d — title"
+msgstr "Bloc %d — titre"
+
+#. translators: %d: block number.
+#: inc/customizer.php:287
+msgid "Block %d — text"
+msgstr "Bloc %d — texte"
+
+#. translators: %d: block number.
+#: inc/customizer.php:289
+msgid "Block %d — link (optional)"
+msgstr "Bloc %d — lien (facultatif)"
+
+#: inc/customizer.php:293
+msgid "Home posts"
+msgstr "Articles (accueil)"
+
+#: inc/customizer.php:294
+msgid "Show the content of the static front page (if one is set)"
+msgstr "Afficher le contenu de la page d'accueil statique (si définie)"
+
+#: inc/customizer.php:295
+msgid "Show the latest posts grid"
+msgstr "Afficher la grille des derniers articles"
+
+#: inc/customizer.php:297
+msgid "Number of posts"
+msgstr "Nombre d'articles"
+
+#: inc/customizer.php:300
+msgid "Sidebar & footer"
+msgstr "Barre latérale et pied de page"
+
+#: inc/customizer.php:300
+msgid "Used when the \"Sidebar\" widget area is empty."
+msgstr "Utilisé quand la zone de widgets « Barre latérale » est vide."
+
+#: inc/customizer.php:301
+msgid "Show recent posts"
+msgstr "Afficher les articles récents"
+
+#: inc/customizer.php:302
+msgid "Recent posts title"
+msgstr "Titre des articles récents"
+
+#: inc/customizer.php:303
+msgid "Contact title"
+msgstr "Titre du bloc contact"
+
+#: inc/customizer.php:304
+msgid "Contact text"
+msgstr "Texte de contact"
+
+#: inc/customizer.php:305
+msgid "Email"
+msgstr "E-mail"
+
+#: inc/customizer.php:306
+msgid "Phone"
+msgstr "Téléphone"
+
+#: inc/customizer.php:307
+msgid "Address"
+msgstr "Adresse"
+
+#: inc/customizer.php:308
+msgid "Footer text"
+msgstr "Texte du pied de page"
+
+#: inc/customizer.php:308
+msgid "Leave empty for \"© Year Site name\"."
+msgstr "Laisser vide pour « © Année Nom du site »."
+
+#: inc/customizer.php:309
+msgid "Show the theme credit"
+msgstr "Afficher le crédit du thème"
+
+#: inc/customizer.php:329
+msgid "Close the list"
+msgstr "Fermer la liste"
+
+#: inc/customizer.php:330
+msgid "None"
+msgstr "Aucune"
+
+#: inc/customizer.php:331
+msgid "Loading icons…"
+msgstr "Chargement des icônes…"
+
+#: inc/customizer.php:332
+msgid "The icon list could not be loaded."
+msgstr "La liste des icônes n'a pas pu être chargée."
+
+#: inc/customizer.php:333
+msgid "No icon matches."
+msgstr "Aucune icône ne correspond."
+
+#. translators: 1: icons shown, 2: icons found.
+#: inc/customizer.php:335
+msgid "%1$d of %2$d icons"
+msgstr "Icônes affichées : %1$d sur %2$d"
+
+#. translators: %s: social network name.
+#: inc/template-tags.php:65
+msgid "%s (opens in a new tab)"
+msgstr "%s (s'ouvre dans un nouvel onglet)"
+
+#: inc/template-tags.php:104
+msgid "Author:"
+msgstr "Auteur :"
+
+#. translators: used between list items, there is a space after the comma.
+#: inc/template-tags.php:111
+msgid ", "
+msgstr ", "
+
+#: inc/template-tags.php:115
+msgid "Categories:"
+msgstr "Catégories :"
+
+#: inc/template-tags.php:123
+msgid "Leave a comment"
+msgstr "Laisser un commentaire"
+
+#: inc/template-tags.php:124
+msgid "1 comment"
+msgstr "1 commentaire"
+
+#. translators: %: number of comments.
+#: inc/template-tags.php:126
+msgid "% comments"
+msgstr "% commentaires"
+
+#: inc/template-tags.php:177
+msgid "Posts pages"
+msgstr "Pages d'articles"
+
+#: inc/template-tags.php:180
+msgid "Newer"
+msgstr "Plus récents"
+
+#: inc/template-tags.php:195
+msgid "Older"
+msgstr "Plus anciens"
+
+#. translators: 1: WordPress link, 2: theme name.
+#: inc/template-tags.php:216
+msgid "Proudly powered by %1$s. Theme: %2$s."
+msgstr "Propulsé par %1$s. Thème : %2$s."
+
+#: inc/template-tags.php:217
+msgid "https://wordpress.org/"
+msgstr "https://fr.wordpress.org/"
+
+#. Template Name of the theme
+msgid "No title (full width)"
+msgstr "Sans titre (pleine largeur)"
+
+#: search.php:13
+msgid "Search results"
+msgstr "Résultats de recherche"
+
+#. translators: %s: search terms.
+#: search.php:17
+msgid "Results for \"%s\""
+msgstr "Résultats pour « %s »"
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "Rechercher :"
+
+#: searchform.php:12
+msgid "Search&hellip;"
+msgstr "Rechercher&hellip;"
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr "Rechercher"
+
+#: sidebar.php:15
+msgid "Close"
+msgstr "Fermer"
+
+#: sidebar.php:19
+msgid "Site search"
+msgstr "Recherche sur le site"
+
+#: sidebar.php:21
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: sidebar.php:37
+msgid "Home"
+msgstr "Accueil"
+
+#: sidebar.php:106
+msgid "Email:"
+msgstr "E-mail :"
+
+#: sidebar.php:109
+msgid "Phone:"
+msgstr "Téléphone :"
+
+#: sidebar.php:112
+msgid "Address:"
+msgstr "Adresse :"
+
+#: single.php:17
+msgid "Previous post"
+msgstr "Article précédent"
+
+#: single.php:18
+msgid "Next post"
+msgstr "Article suivant"
+
+#: template-parts/content-card.php:26
+msgid "Read more"
+msgstr "Lire la suite"
+
+#: template-parts/content-none.php:11
+msgid "Nothing found"
+msgstr "Aucun résultat"
+
+#: template-parts/content-none.php:13
+msgid "Sorry, nothing matched your search. Try again with other words."
+msgstr ""
+"Désolé, aucun résultat ne correspond à votre recherche. Essayez avec "
+"d'autres mots."
+
+#: template-parts/content-none.php:15
+msgid "There is no content here yet. A search may help."
+msgstr "Il n'y a pas encore de contenu ici. Une recherche peut vous aider."
+
+#. translators: %s: post title, only visible to screen readers.
+#: template-parts/entry.php:29
+msgid "Continue reading %s"
+msgstr "Lire la suite %s"
+
+#: template-parts/entry.php:35
+msgid "Page"
+msgstr "Page"
+
+#: template-parts/entry.php:35
+msgid "Pages:"
+msgstr "Pages :"
+
+#: template-parts/entry.php:48
+msgid "Tags:"
+msgstr "Étiquettes :"
+
+#. translators: %s: post title, only visible to screen readers.
+#: template-parts/entry.php:54
+msgid "Edit %s"
+msgstr "Modifier %s"

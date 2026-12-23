@@ -1,0 +1,26 @@
+/* DS Nice Chronicles — sélecteur d'icônes du Customizer */
+.ds-icon-current { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.ds-icon-preview {
+	display: inline-flex; align-items: center; justify-content: center;
+	width: 40px; height: 40px; border: 1px solid #dcdcde; border-radius: 4px;
+	background: #fff; font-size: 20px; color: #1d6b73; flex: none;
+}
+.ds-icon-none { font-size: 11px; color: #8c8f94; }
+.ds-icon-clear { color: #b32d2e; }
+.ds-icon-panel { border: 1px solid #dcdcde; background: #fff; padding: 8px; margin-bottom: 8px; }
+.ds-icon-filters { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.ds-icon-filters input, .ds-icon-filters select { width: 100%; max-width: none; }
+.ds-icon-grid {
+	display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 4px;
+	max-height: 300px; overflow-y: auto;
+}
+.ds-icon-item {
+	height: 38px; border: 1px solid transparent; border-radius: 3px; background: #f6f7f7;
+	font-size: 17px; color: #3d4449; cursor: pointer; padding: 0;
+}
+.ds-icon-item:hover, .ds-icon-item:focus { border-color: #2271b1; color: #2271b1; background: #fff; outline: none; }
+.ds-icon-item.is-selected { background: #1d6b73; color: #fff; border-color: #1d6b73; }
+.ds-icon-status { margin: 6px 0; font-size: 12px; color: #646970; }
+.ds-icon-manual summary { cursor: pointer; font-size: 12px; color: #646970; }
+.ds-icon-manual input { width: 100%; margin-top: 4px; }
+.ds-icon-panel[hidden], .ds-icon-more[hidden] { display: none; }
